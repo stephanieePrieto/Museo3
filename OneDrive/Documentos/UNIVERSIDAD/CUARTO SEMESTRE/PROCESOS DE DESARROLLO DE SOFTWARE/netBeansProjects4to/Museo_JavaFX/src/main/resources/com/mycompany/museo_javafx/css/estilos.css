@@ -1,0 +1,82 @@
+.fondo-login{
+    -fx-background-image: url("/com/mycompany/img/noche_estrellada.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+
+/* El cuadro donde están los textos */
+.login-box-premium {
+    -fx-background-color: rgba(0, 0, 0, 0.5); /* Negro muy translúcido para que resalten las letras */
+    -fx-background-radius: 20;
+    -fx-padding: 30;
+}
+
+/* ESTO ES PARA QUE SE VEAN LAS LETRAS */
+.label {
+    -fx-text-fill: white; /* Letras blancas */
+    -fx-effect: dropshadow(gaussian, black, 5, 0, 0, 1); /* Sombra negra para leer mejor */
+}
+
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 15;
+    -fx-font-weight: bold;
+}
+
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+/* Para que los cuadros de texto no se vean cuadrados y grises */
+.text-field, .password-field {
+    -fx-background-radius: 15;
+    -fx-background-color: rgba(255, 255, 255, 0.9); /* Casi blanco para que resalten */
+    -fx-padding: 8;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 15;
+}
+/* Fondo elegante para el Catálogo */
+.fondo-artistas {
+    -fx-background-color: linear-gradient(to bottom right, #0f2027, #203a43, #2c5364);
+}
+
+/* Título con sombra para que resalte */
+.label-titulo {
+    -fx-text-fill: #ecf0f1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0, 0, 2);
+}
+
+/* Etiquetas blancas para leer bien sobre el fondo oscuro */
+.label-texto {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Botones con estilo moderno */
+.button-premium {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 15;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 3);
+}
+
+.button-premium:hover {
+    -fx-background-color: #2980b9;
+    -fx-scale-x: 1.05;
+}
+
+/* Campos de texto redondeados */
+.input-premium {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 5;
+}
+
+/* Estilo para la tabla */
+.table-premium {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-overflow-hidden: true;
+}

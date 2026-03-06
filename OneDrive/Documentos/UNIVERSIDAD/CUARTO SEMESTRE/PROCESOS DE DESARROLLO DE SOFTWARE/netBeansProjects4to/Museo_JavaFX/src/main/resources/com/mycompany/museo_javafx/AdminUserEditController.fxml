@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" fx:id="APane1" prefHeight="500.0" prefWidth="850.0" styleClass="fondo-artistas" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.museo_javafx.controller.AdminUserEditController">
+   <children>
+      <Button fx:id="BVolver" layoutX="15.0" layoutY="15.0" onAction="#cambiarAdminView" styleClass="button-premium" text="⬅ Volver" />
+      
+      <Label fx:id="JL1" alignment="CENTER" layoutX="120.0" layoutY="15.0" prefWidth="650.0" styleClass="label-titulo" text="ADMINISTRACIÓN DE USUARIOS" textAlignment="CENTER">
+         <font>
+            <Font name="Microsoft Himalaya" size="49.0" />
+         </font>
+      </Label>
+
+      <VBox layoutX="20.0" layoutY="110.0" prefWidth="120.0" spacing="15.0">
+         <children>
+            <Label styleClass="label-texto" text="SELECCIONA:" />
+            <Button fx:id="BAgregar" mnemonicParsing="false" onAction="#cambiarAgregar" prefWidth="110.0" styleClass="button-premium" text="Agregar" />
+            <Button fx:id="BEditar" mnemonicParsing="false" onAction="#cambiarEditar" prefWidth="110.0" styleClass="button-premium" text="Editar" />
+            <Button fx:id="BEliminar" mnemonicParsing="false" onAction="#cambiarEliminar" prefWidth="110.0" styleClass="button-premium" text="Eliminar" />
+         </children>
+      </VBox>
+
+      <StackPane fx:id="SP1" layoutX="160.0" layoutY="110.0" prefHeight="350.0" prefWidth="250.0">
+         <children>
+            <AnchorPane fx:id="AP3" visible="false">
+               <children>
+                  <VBox layoutX="10.0" layoutY="10.0" spacing="10.0">
+                     <children>
+                        <Label fx:id="LNombre" styleClass="label-texto" text="Nombre:" />
+                        <TextField fx:id="TFN" prefWidth="200.0" styleClass="input-premium" />
+                        <Label fx:id="LContraseña" styleClass="label-texto" text="Contraseña:" />
+                        <PasswordField fx:id="TFC" prefWidth="200.0" styleClass="input-premium" />
+                        <Label fx:id="LRol" styleClass="label-texto" text="Rol:" />
+                        <ComboBox fx:id="CB1" prefWidth="200.0" promptText="admin" styleClass="input-premium" />
+                        <Button fx:id="BCrear" mnemonicParsing="false" onAction="#crearUsuario" styleClass="button-premium" text="Crear Usuario" />
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+
+            <AnchorPane fx:id="AP1" visible="false">
+               <children>
+                  <VBox layoutX="10.0" layoutY="10.0" spacing="10.0">
+                     <children>
+                        <Label styleClass="label-texto" text="ID del usuario a editar:" />
+                        <TextField fx:id="TFID" prefWidth="200.0" styleClass="input-premium" />
+                        <Label styleClass="label-texto" text="Nuevo nombre:" />
+                        <TextField fx:id="TFNuevoNombre" prefWidth="200.0" styleClass="input-premium" />
+                        <Button fx:id="BNombre" mnemonicParsing="false" onAction="#modificarNombre" styleClass="button-premium" text="Guardar Nombre" />
+                        <Label styleClass="label-texto" text="Nueva contraseña:" />
+                        <TextField fx:id="TFNuevaContraseña" prefWidth="200.0" styleClass="input-premium" />
+                        <Button fx:id="BContraseña" mnemonicParsing="false" onAction="#modificarContraseña" styleClass="button-premium" text="Guardar Contraseña" />
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+
+            <AnchorPane fx:id="AP2" visible="false">
+               <children>
+                  <VBox layoutX="10.0" layoutY="10.0" spacing="10.0">
+                     <children>
+                        <Label fx:id="LUsuarioEliminar" styleClass="label-texto" text="ID del usuario a eliminar:" />
+                        <TextField fx:id="TFEliminar" prefWidth="200.0" styleClass="input-premium" />
+                        <Button fx:id="BEliminarUser" mnemonicParsing="false" onAction="#eliminarUsuario" styleClass="button-premium" text="Eliminar Definitivamente" />
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+         </children>
+      </StackPane>
+
+      <VBox layoutX="430.0" layoutY="110.0" spacing="10.0">
+         <children>
+            <TextField fx:id="txtBuscar" prefHeight="30.0" prefWidth="380.0" promptText="🔍 Buscar por nombre, ID o rol..." styleClass="input-premium" />
+            
+            <TableView fx:id="TV1" prefHeight="310.0" prefWidth="380.0" styleClass="table-premium">
+               <columns>
+                  <TableColumn fx:id="columnaId" prefWidth="50.0" text="ID" />
+                  <TableColumn fx:id="columnaNombre" prefWidth="120.0" text="Nombre" />
+                  <TableColumn fx:id="columnaContraseña" prefWidth="120.0" text="Contraseña" />
+                  <TableColumn fx:id="columnaRol" prefWidth="85.0" text="Rol" />
+               </columns>
+            </TableView>
+         </children>
+      </VBox>
+
+      <ListView fx:id="LV1" managed="false" visible="false" />
+   </children>
+</AnchorPane>
